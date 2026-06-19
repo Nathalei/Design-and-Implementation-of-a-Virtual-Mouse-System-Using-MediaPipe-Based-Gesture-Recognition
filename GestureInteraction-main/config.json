@@ -1,0 +1,72 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 1280,
+    "height": 720,
+    "flip": true
+  },
+  "detector": {
+    "max_hands": 1,
+    "detection_confidence": 0.8,
+    "tracking_confidence": 0.5
+  },
+  "control_region": {
+    "x1": 100,
+    "y1": 100,
+    "x2": 1000,
+    "y2": 500
+  },
+  "mouse": {
+    "smooth": 6,
+    "click_distance": 43,
+    "click_release_distance": 58,
+    "stable_frames": 3,
+    "click_confirm_frames": 5,
+    "double_click_confirm_frames": 5,
+    "right_click_confirm_frames": 6,
+    "drag_confirm_frames": 4,
+    "move_deadzone": 3,
+    "drag_smooth": 2.2,
+    "drag_deadzone": 0.5,
+    "edge_margin": 0.08,
+    "system_double_click_gap": 0.06
+  },
+  "presentation": {
+    "start_confirm_frames": 12,
+    "exit_ignore_seconds": 1.0
+  },
+  "media": {
+    "play_confirm_frames": 6
+  },
+  "cooldowns": {
+    "left_click": 0.8,
+    "right_click": 0.9,
+    "presentation_key": 0.75,
+    "presentation_slide": 1.0,
+    "media_track": 2.0,
+    "media_play": 0.25,
+    "media_pause": 0.25,
+    "volume": 0.10
+  },
+  "apps": {
+    "presentation_processes": ["powerpnt.exe", "wpp.exe"],
+    "music_processes": ["cloudmusic.exe", "qqmusic.exe", "spotify.exe", "music.ui.exe", "wmplayer.exe"],
+    "music_title_keywords": ["音乐", "music", "网易云", "qq音乐", "spotify", "media player"]
+  },
+  "ui": {
+    "show_panel": true,
+    "show_region": true,
+    "show_landmarks": true
+  },
+  "metrics": {
+    "enabled": true,
+    "output_file": "gesture_metrics.csv"
+  },
+  "calibration": {
+    "enabled": true,
+    "file": "calibration.json"
+  },
+  "logging": {
+    "verbose": false
+  }
+}
